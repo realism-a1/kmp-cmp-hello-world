@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+local.properties
+*.ap_
+
+# Android Studio
+.idea/
+*.iml
+*.DS_Store
+
+# Android
+app/build/
+*.apk
+*.aab
+
+# KMM
+iosApp/
+
+# OS
+.DS_Store
+Thumbs.db
