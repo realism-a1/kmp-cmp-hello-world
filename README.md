@@ -65,5 +65,5 @@ The entire UI lives in `composeApp/src/commonMain/kotlin/ru/realism/cmp/App.kt`:
 - ✅ Android APK builds successfully with `assembleDebug`
 - ✅ Kotlin Multiplatform configuration validated
 - ✅ Compose dependencies resolved correctly
-- ✅ iOS source sets configured (`iosArm64`, `iosSimulatorArm64`, `iosX64`)
+- ✅ iOS source sets configured (`iosArm64`, `iosSimulatorArm64`)
 - ❌ iOS Xcode build not verified (no macOS/Xcode in build environment)

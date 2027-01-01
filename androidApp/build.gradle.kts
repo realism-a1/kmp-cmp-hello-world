@@ -37,14 +37,3 @@ android {
         compose = true
     }
 }
-
-// android-37.0 is baked into the Docker image and cannot be removed.
-// AGP 9 checks AAR metadata during configuration and fails because
-// CMP 1.13.0 requires compileSdk 37.1+. Disable the check here.
-afterEvaluate {
-    tasks.matching { task ->
-        task.javaClass.simpleName.contains("AarMetadata", ignoreCase = true)
-    }.forEach { task ->
-        (task as? org.gradle.api.Task)?.enabled = false
-    }
-}
