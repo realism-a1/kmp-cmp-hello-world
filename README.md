@@ -31,7 +31,8 @@ iosApp/        — Xcode project (SwiftUI wrapper for Compose)
 
 - JDK 21
 - Android SDK (Platform 37, Build Tools 37)
-- Xcode 16+ (for iOS builds, macOS required)
+- Xcode 17.0+ (for iOS builds, macOS required)
+- iOS minimum deployment target: 15.0
 
 ## Build
 

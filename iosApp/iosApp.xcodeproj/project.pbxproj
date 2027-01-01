@@ -7,58 +7,80 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A100000100000200010101 /* ComposeApp.framework in Frameworks */ = {isa = PBXBuildFile; productRef = A100000100000200010201 /* ComposeApp.framework */; };
-		A100000100000200010202 /* iOSAppApp.swift */ = {isa = PBXBuildFile; fileRef = A100000100000200010203 /* iOSAppApp.swift */; };
-		A100000100000200010204 /* ContentView.swift */ = {isa = PBXBuildFile; fileRef = A100000100000200010205 /* ContentView.swift */; };
-		A100000100000200010206 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A100000100000200010207 /* Assets.xcassets */; };
+		A1B2C3D4E5F60001 /* ComposeApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60002 /* ComposeApp.framework */; settings = {ATTRIBUTES = [BuildPhasesIncludeInLibrariesOnly]; }; };
+		A1B2C3D4E5F60003 /* iOSAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60004 /* iOSAppApp.swift */; };
+		A1B2C3D4E5F60005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60006 /* ContentView.swift */; };
+		A1B2C3D4E5F60007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60008 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A100000100000200010201 /* ComposeApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = ComposeApp.framework; sourceTree = "<group>"; };
-		A100000100000200010203 /* iOSAppApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = iOSAppApp.swift; path = iOSApp/iOSAppApp.swift; sourceTree = "<group>"; };
-		A100000100000200010205 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = ContentView.swift; path = iOSApp/ContentView.swift; sourceTree = "<group>"; };
-		A100000100000200010207 /* Assets.xcassets */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = xcassets; name = Assets.xcassets; path = iOSApp/Assets.xcassets; sourceTree = "<group>"; };
-		A100000100000200010208 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = plist; name = "Info.plist"; path = iOSApp/Info.plist; sourceTree = "<group>"; };
-		A100000100000200010209 /* iOSApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60002 /* ComposeApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = ComposeApp.framework; sourceTree = SOURCE_ROOT; };
+		A1B2C3D4E5F60004 /* iOSAppApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = iOSAppApp.swift; path = iOSApp/iOSAppApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60006 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = ContentView.swift; path = iOSApp/ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60008 /* Assets.xcassets */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = xcassets; name = Assets.xcassets; path = iOSApp/Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F60009 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = plist; name = "Info.plist"; path = iOSApp/Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000A /* iOSApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXBuildPhase section */
-		A100000100000200020101 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A100000100000200010202 /* iOSAppApp.swift */,
-				A100000100000200010204 /* ContentView.swift */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		A100000100000200020102 /* Frameworks */ = {
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F60010 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A100000100000200010101 /* ComposeApp.framework in Frameworks */,
+				A1B2C3D4E5F60001 /* ComposeApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A100000100000200020103 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A100000100000200010206 /* Assets.xcassets in Resources */,
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D4E5F60020 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60021 /* iOSApp */,
+				A1B2C3D4E5F60022 /* Frameworks */,
+				A1B2C3D4E5F60023 /* Products */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
+			sourceTree = "<group>";
 		};
-/* End PBXBuildPhase section */
+		A1B2C3D4E5F60021 /* iOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60004 /* iOSAppApp.swift */,
+				A1B2C3D4E5F60006 /* ContentView.swift */,
+				A1B2C3D4E5F60008 /* Assets.xcassets */,
+				A1B2C3D4E5F60009 /* Info.plist */,
+			);
+			path = iOSApp;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F60022 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60002 /* ComposeApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F60023 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000A /* iOSApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A100000100000200030101 /* iOSApp */ = {
+		A1B2C3D4E5F60030 /* iOSApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A100000100000200030202 /* Build configuration list for PBXNativeTarget "iOSApp" */;
+			buildConfigurationList = A1B2C3D4E5F60032 /* Build configuration list for PBXNativeTarget "iOSApp" */;
 			buildPhases = (
-				A100000100000200020101 /* Sources */,
-				A100000100000200020102 /* Frameworks */,
-				A100000100000200020103 /* Resources */,
-				A100000100000200020104 /* Compile Kotlin Framework */,
+				A1B2C3D4E5F60040 /* Compile Kotlin Framework */,
+				A1B2C3D4E5F60041 /* Sources */,
+				A1B2C3D4E5F60042 /* Frameworks */,
+				A1B2C3D4E5F60043 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -66,25 +88,25 @@
 			);
 			name = iOSApp;
 			productName = iOSApp;
-			productReference = A100000100000200010209 /* iOSApp.app */;
+			productReference = A1B2C3D4E5F6000A /* iOSApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A100000100000200040101 /* Project object */ = {
+		A1B2C3D4E5F60050 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					A100000100000200030101 = {
+					A1B2C3D4E5F60030 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = A100000100000200040102 /* Build configuration list for PBXProject "iOSApp" */;
+			buildConfigurationList = A1B2C3D4E5F60051 /* Build configuration list for PBXProject "iOSApp" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -92,61 +114,31 @@
 				en,
 				Base,
 			);
-			mainGroup = A100000100000200050101;
-			productRefGroup = A100000100000200050103 /* Products */;
+			mainGroup = A1B2C3D4E5F60020 /* Root */;
+			productRefGroup = A1B2C3D4E5F60023 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A100000100000200030101 /* iOSApp */,
+				A1B2C3D4E5F60030 /* iOSApp */,
 			);
 		};
 /* End PBXProject section */
 
-/* Begin PBXGroup section */
-		A100000100000200050101 /* Root */ = {
-			isa = PBXGroup;
-			children = (
-				A100000100000200050102 /* iOSApp */,
-				A100000100000200050102a /* Frameworks */,
-				A100000100000200050103 /* Products */,
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F60043 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60007 /* Assets.xcassets in Resources */,
 			);
-			sourceTree = "<group>";
+			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A100000100000200050102 /* iOSApp */ = {
-			isa = PBXGroup;
-			children = (
-				A100000100000200010203 /* iOSAppApp.swift */,
-				A100000100000200010205 /* ContentView.swift */,
-				A100000100000200010207 /* Assets.xcassets */,
-				A100000100000200010208 /* Info.plist */,
-			);
-			path = iOSApp;
-			sourceTree = "<group>";
-		};
-		A100000100000200050102a /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				A100000100000200010201 /* ComposeApp.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		A100000100000200050103 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				A100000100000200010209 /* iOSApp.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-/* End PBXGroup section */
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		A100000100000200020104 /* Compile Kotlin Framework */ = {
+		A1B2C3D4E5F60040 /* Compile Kotlin Framework */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
-			_FILES = (
-			);
 			files = (
 			);
 			inputFilePaths = (
@@ -156,12 +148,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Compile Kotlin Framework — KMP Direct Integration\n# This script invokes Gradle to build the ComposeApp.framework\n# before Xcode links it into the iOSApp target.\n\nif [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n    echo \"Skipping Gradle build task invocation\"\n    exit 0\nfi\n\ncd \"$SRCROOT/..\"\n./gradlew :composeApp:embedAndSignAppleFrameworkForXcode\n";
+			shellScript = "# Compile Kotlin Framework\n# Invokes Gradle to build ComposeApp.framework before Swift compilation.\n\nif [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n    echo \"Skipping Gradle build task invocation\"\n    exit 0\nfi\n\ncd \"$SRCROOT/..\"\n./gradlew :composeApp:embedAndSignAppleFrameworkForXcode\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F60041 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60003 /* iOSAppApp.swift in Sources */,
+				A1B2C3D4E5F60005 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
 /* Begin XCBuildConfiguration section */
-		A100000100000200060101 /* Debug */ = {
+		A1B2C3D4E5F60060 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -177,7 +181,7 @@
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = ../iosApp/Info.plist;
+				INFOPLIST_FILE = iosApp/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -196,7 +200,7 @@
 			};
 			name = Debug;
 		};
-		A100000100000200060102 /* Release */ = {
+		A1B2C3D4E5F60061 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -211,7 +215,7 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_OPTIMIZATION_LEVEL = s;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = ../iosApp/Info.plist;
+				INFOPLIST_FILE = iosApp/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -228,10 +232,10 @@
 			};
 			name = Release;
 		};
-		A100000100000200060103 /* Debug */ = {
+		A1B2C3D4E5F60062 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -264,7 +268,10 @@
 				DEFINES_MODULE = YES;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_UNSAFE_BLOCK_DRIVER_EXCEPTION_HANDLING = YES;
-				FRAMEWORK_SEARCH_PATHS = "$(ORIGINAL_BUILD_DIR)/$(FRAMEWORK_FOLDER_PATH)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(DERIVED_FILE_DIR)",
+				);
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -277,15 +284,16 @@
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		A100000100000200060104 /* Release */ = {
+		A1B2C3D4E5F60063 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -318,7 +326,10 @@
 				DEFINES_MODULE = YES;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_UNSAFE_BLOCK_DRIVER_EXCEPTION_HANDLING = YES;
-				FRAMEWORK_SEARCH_PATHS = "$(ORIGINAL_BUILD_DIR)/$(FRAMEWORK_FOLDER_PATH)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(DERIVED_FILE_DIR)",
+				);
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -329,6 +340,7 @@
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -337,46 +349,24 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A100000100000200070101 /* Build configuration list for PBXNativeTarget "iOSApp" */ = {
+		A1B2C3D4E5F60032 /* Build configuration list for PBXNativeTarget "iOSApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A100000100000200060103 /* Debug */,
-				A100000100000200060104 /* Release */,
+				A1B2C3D4E5F60062 /* Debug */,
+				A1B2C3D4E5F60063 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 		};
-		A100000100000200070102 /* Build configuration list for PBXProject "iOSApp" */ = {
+		A1B2C3D4E5F60051 /* Build configuration list for PBXProject "iOSApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A100000100000200060101 /* Debug */,
-				A100000100000200060102 /* Release */,
+				A1B2C3D4E5F60060 /* Debug */,
+				A1B2C3D4E5F60061 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftFileReference section */
-		A100000100000200080101 /* iOSAppApp.swift */ = {
-			isa = XCRemoteSwiftFileReference;
-			lastKnownExtension = swift;
-			name = iOSAppApp.swift;
-			sourceTree = "<group>";
-		};
-		A100000100000200080102 /* ContentView.swift */ = {
-			isa = XCRemoteSwiftFileReference;
-			lastKnownExtension = swift;
-			name = ContentView.swift;
-			sourceTree = "<group>";
-		};
-/* End XCRemoteSwiftFileReference section */
-
-/* Begin XCSwiftPackageProductReference section */
-		A100000100000200090101 /* ComposeApp.framework */ = {
-			isa = XCSwiftPackageProductReference;
-			productName = ComposeApp;
-		};
-/* End XCSwiftPackageProductReference section */
-
 	};
-	rootObject = A100000100000200040101 /* Project object */;
+	rootObject = A1B2C3D4E5F60050 /* Project object */;
 }
