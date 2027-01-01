@@ -2,237 +2,53 @@
 <scheme
    lastEditedVersion="2"
    version="1.9">
-   <buildAction
-      buildArgumentsPath=""
+   <BuildAction
+      buildArguments="."
       parallelizeBuildables="YES"
-      buildImplicitDependencies="YES"
-      title="Build"
-      productName="">
-      <buildables>
-         <buildable
-            name="iOSApp"
-            parallelizeable="YES"
-            buildsAlongsideOriginalTargets="YES"
-            topLevel="0">
-            <buildableReference
-               buildableIdentifier="primary"
-               buildableLabel="Build"
-               blueprintSelector="S*"
-               selector="S2-A1B2C3D4E5F60032"
-               blueprintFilename="project.pbxproj"
-               blueprintPath="iosApp/iosApp.xcodeproj/project.pbxproj">
-               <buildableProductRunnable
-                  runnableDebuggingMode="0">
-               </buildableProductRunnable>
-            </buildableReference>
-         </buildable>
-      </buildables>
-      <runPostactionsOnShutdown>
-         <userDefined>
-            <name>NOOP</name>
-            <script>echo "Post-build cleanup"</script>
-         </runPostactionsOnShutdown>
-      </runPostactionsOnShutdown>
-   </buildAction>
-   <testAction
-      buildConfigurationName="Debug"
-      testLanguage=""
-      testRegion=""
-      selectedDevices=""
-      customPath="/Users/runner/work/kmp-cmp-hello-world/iosApp"
-      parallelizeTests="NO">
-      <testables>
-         <testable
-            runnerSkipInsteadOfFail="NO"
-            testBundleIdentifier="S2-A1B2C3D4E5F60032T*"
-            testablesLocation="2"
-            testBundlePath="iOSApp.xctest">
-            <testableReference
-               buildableIdentifier="primary"
-               buildableLabel="Test"
-               blueprintSelector="S2-A1B2C3D4E5F60032"
-               selector="T*A1B2C3D4E5F60030-PBXNativeTarget"
-               blueprintFilename="project.pbxproj"
-               blueprintPath="iosApp/iosApp.xcodeproj/project.pbxproj">
-               <testableIdentifier
-                  masterModule="iOSApp"
-                  moduleOrder="0">
-               </testableIdentifier>
-               <buildableProductRunnable
-                  runnableDebuggingMode="0">
-               </buildableProductRunnable>
-            </testableReference>
-         </testable>
-      </testables>
-      <postActions
-         clearExecutionSurface="NO">
-         <contentScript>
-         </contentScript>
-      </postActions>
-      <preActions
-         clearExecutionSurface="NO">
-         <contentScript>
-         </contentScript>
-      </preActions>
-   </testAction>
-   <launchAction
+      buildImplicitDependencies="YES">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting="YES"
+            buildForRunning="YES"
+            buildForProfiling="YES"
+            buildForArchiving="YES"
+            buildForAnalyzing="YES">
+            <BuildableReference
+               BuildableIdentifier="primary"
+               BlueprintPath="iosApp/iosApp.xcodeproj/project.pbxproj"
+               BlueprintName="iOSApp"
+               ReferencedContainer="container:iosApp.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
       buildConfiguration="Debug"
-      selectedDeveloperKeyboardShortcut="5053965624585727"
-      customPath="/Users/runner/work/kmp-cmp-hello-world/iosApp"
-      bundleIdentifier="ru.realism.cmp.iOSApp"
-      allowedProductProfile="NO"
-      runLanguage=""
-      runRegion=""
-      taskLaunchSessionTargetTemperature="0"
-      ignorePersistentStateOnLaunch="NO"
-      debugDocumentHistory="NO"
-      shortenCSSINarguments="NO"
-      argumentsPath=""
-      passSystemVariablesToTarget="YES"
-      passConfigVariablesToTarget="YES"
-      stopOnApps="NO"
-      allowLocationSimulation="YES">
-      <selectedEditorSubset
-         current="9"
-         fileName="">
-         <editors>
-            <editor key="texteditor.id.code"
-               executable="YES"
-               visible="YES"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.debug"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.design"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.memory"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.performance"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.raw"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.resolved"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.strings"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-            <editor key="texteditor.id.uikit"
-               executable="NO"
-               visible="NO"
-               fileTypes="NO">
-            </editor>
-         </editors>
-      </selectedEditorSubset>
-      <expandFrameOnLaunch>
-         <customPath>
-            <customWorkingDir href="0">
-            </customWorkingDir>
-            <env FBSDK_LOGGING_LEVEL="error">
-            </env>
-            <env PATH="/usr/bin:/bin:/usr/sbin:/sbin:/Library/Frameworks/Mono.framework/Versions/Current/Commands">
-            </env>
-            <keyAllowTargetPlatformSimulatorRestrictions href="1">
-            </keyAllowTargetPlatformSimulatorRestrictions>
-            <keyCFBundleIdentifier href="2">
-            </keyCFBundleIdentifier>
-            <locationSimpleReference href="3">
-            </locationSimpleReference>
-         </customPath>
-      </expandFrameOnLaunch>
-   </launchAction>
-   <profileAction
+      selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv="YES"
+      shouldAutocreateTestPlan="YES">
+   </TestAction>
+   <LaunchAction
+      buildConfiguration="Debug"
+      selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle="0"
+      useCustomWorkingDirectory="NO"
+      ignoresPersistentStateOnLaunch="NO"
+      debugDocumentVersion="YES"
+      debugExecutable="YES">
+   </LaunchAction>
+   <ProfileAction
       buildConfiguration="Release"
-      namedUUID="E8C0B8A1-4D2F-4E3A-9B7C-1D5F6A8E9C0B"
-      customPath="/Users/runner/work/kmp-cmp-hello-world/iosApp"
-      bundleIdentifier="ru.realism.cmp.iOSApp"
-      allowLocationSimulation="YES"
-      debugDocumentHistory="NO"
-      taskLaunchSessionTargetTemperature="0"
-      argumentsPath=""
-      passSystemVariablesToTarget="YES"
-      passConfigVariablesToTarget="YES"
-      stopOnApps="NO"
-      runLanguage=""
-      runRegion="">
-      <expandFrameOnLaunch>
-         <customPath>
-            <customWorkingDir href="0">
-            </customWorkingDir>
-            <env FBSDK_LOGGING_LEVEL="error">
-            </env>
-            <env PATH="/usr/bin:/bin:/usr/sbin:/sbin:/Library/Frameworks/Mono.framework/Versions/Current/Commands">
-            </env>
-            <keyAllowTargetPlatformSimulatorRestrictions href="1">
-            </keyAllowTargetPlatformSimulatorRestrictions>
-            <keyCFBundleIdentifier href="2">
-            </keyCFBundleIdentifier>
-            <locationSimpleReference href="3">
-            </locationSimpleReference>
-         </customPath>
-      </expandFrameOnLaunch>
-      <buildableProductRunnable
-         runnableDebuggingMode="0">
-         <targetSupportSessionInfoStyleData>
-         </targetSupportSessionInfoStyleData>
-      </buildableProductRunnable>
-   </profileAction>
-   <analyzeAction
+      shouldUseLaunchSchemeArgsEnv="YES"
+      savedToolIdentifier="">
+   </ProfileAction>
+   <AnalyzeAction
       buildConfiguration="Debug">
-      <expandFrameOnLaunch>
-         <customPath>
-            <customWorkingDir href="0">
-            </customWorkingDir>
-            <env FBSDK_LOGGING_LEVEL="error">
-            </env>
-            <env PATH="/usr/bin:/bin:/usr/sbin:/sbin:/Library/Frameworks/Mono.framework/Versions/Current/Commands">
-            </env>
-            <keyAllowTargetPlatformSimulatorRestrictions href="1">
-            </keyAllowTargetPlatformSimulatorRestrictions>
-            <keyCFBundleIdentifier href="2">
-            </keyCFBundleIdentifier>
-            <locationSimpleReference href="3">
-            </locationSimpleReference>
-         </customPath>
-      </expandFrameOnLaunch>
-   </analyzeAction>
-   <archiveAction
+   </AnalyzeAction>
+   <ArchiveAction
       buildConfiguration="Release"
       revealArchiveInOrganizer="YES">
-      <expandFrameOnLaunch>
-         <customPath>
-            <customWorkingDir href="0">
-            </customWorkingDir>
-            <env FBSDK_LOGGING_LEVEL="error">
-            </env>
-            <env PATH="/usr/bin:/bin:/usr/sbin:/sbin:/Library/Frameworks/Mono.framework/Versions/Current/Commands">
-            </env>
-            <keyAllowTargetPlatformSimulatorRestrictions href="1">
-            </keyAllowTargetPlatformSimulatorRestrictions>
-            <keyCFBundleIdentifier href="2">
-            </keyCFBundleIdentifier>
-            <locationSimpleReference href="3">
-            </locationSimpleReference>
-         </customPath>
-      </expandFrameOnLaunch>
-   </archiveAction>
+   </ArchiveAction>
 </scheme>
