@@ -1,10 +1,10 @@
 import UIKit
 import SwiftUI
-import common
+import ComposeApp
 
 struct ComposeView: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> UIViewController {
-        Main_iosKt.mainViewController()
+        ComposeAppKt.MainViewController()
     }
 
     func updateUIViewController(_ uiViewController: UIViewController, context: Context) {}

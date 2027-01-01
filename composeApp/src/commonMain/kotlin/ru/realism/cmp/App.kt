@@ -26,7 +26,7 @@ fun App() {
         )
         Spacer(modifier = Modifier.height(8.dp))
         Text(
-            text = "Kotlin Multiplatform + Compose",
+            text = "Kotlin Multiplatform + Compose Multiplatform",
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )

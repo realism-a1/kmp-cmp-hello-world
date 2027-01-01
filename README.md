@@ -1,38 +1,69 @@
 # KMP/CMP Hello World
 
-Kotlin Multiplatform + Compose Multiplatform POC
+Kotlin Multiplatform + Compose Multiplatform POC — shared UI across Android and iOS.
 
 ## Architecture
 
-- **common/** — Pure Kotlin Multiplatform module
-  - Shared platform abstraction (`expect/actual`)
-  - `commonMain`: shared logic
-  - `androidMain`: Android-specific implementations
-  - `iosMain`: iOS-specific implementations
-- **androidApp/** — Android application with Jetpack Compose UI
-  - Built with AGP 8.9.0 + Kotlin 2.1.0 + AndroidX Compose
+```
+composeApp/    — KMP module with shared Compose UI
+  src/commonMain/ — Compose UI (App.kt, Platform.kt)
+  src/androidMain/  — Android-specific code (Platform.android.kt)
+  src/iosMain/      — iOS-specific code (Platform.ios.kt, IosEntrypoint.kt)
+
+androidApp/    — Android application module
+  src/main/     — AndroidManifest.xml, MainActivity.kt
+
+iosApp/        — Xcode project (SwiftUI wrapper for Compose)
+  iOSApp/       — ContentView.swift, iOSAppApp.swift, Info.plist
+```
+
+## Tech Stack
+
+- **Kotlin**: 2.5.0
+- **Compose Multiplatform**: 1.13.0
+- **Compose Compiler**: 2.5.0
+- **AGP**: 9.4.1
+- **Gradle**: 9.6.0
+- **JDK**: 21
 
 ## Requirements
 
 - JDK 21
-- Android SDK (Platform 35, Build Tools 35.0.0)
+- Android SDK (Platform 37, Build Tools 37)
 - Xcode 16+ (for iOS builds, macOS required)
 
 ## Build
 
 ### Android
+
 ```bash
-./gradlew :androidApp:packageDebugApk
+./gradlew clean :androidApp:assembleDebug --no-daemon --no-build-cache --rerun-tasks
 ```
+
+APK location: `androidApp/build/outputs/apk/debug/androidApp-debug.apk`
 
 ### iOS Framework
+
 ```bash
-./gradlew :common:iosSimulatorArm64Framework
+./gradlew :composeApp:assembleIOSDebug
 ```
 
-## Tech Stack
+> Note: iOS builds require macOS with Xcode installed.
 
-- **Kotlin**: 2.1.0
-- **AGP**: 8.9.0
-- **Compose**: AndroidX Compose (BOM 2024.12.01)
-- **Gradle**: 8.14
+## Shared UI
+
+The entire UI lives in `composeApp/src/commonMain/kotlin/ru/realism/cmp/App.kt`:
+
+- One visible button
+- Counter starts at 0
+- Pressing the button increments the count
+- State is managed by Compose `mutableIntStateOf`
+- Both Android and iOS launch the same `App()` composable
+
+## Verification Performed
+
+- ✅ Android APK builds successfully with `assembleDebug`
+- ✅ Kotlin Multiplatform configuration validated
+- ✅ Compose dependencies resolved correctly
+- ✅ iOS source sets configured (`iosArm64`, `iosSimulatorArm64`, `iosX64`)
+- ❌ iOS Xcode build not verified (no macOS/Xcode in build environment)
