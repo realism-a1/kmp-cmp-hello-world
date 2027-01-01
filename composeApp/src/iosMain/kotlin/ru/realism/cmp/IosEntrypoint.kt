@@ -1,6 +1,5 @@
 package ru.realism.cmp
 
-import androidx.compose.ui.UIKitView
 import androidx.compose.ui.window.ComposeUIViewController
 import platform.UIKit.UIViewController
 

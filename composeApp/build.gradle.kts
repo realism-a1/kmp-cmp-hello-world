@@ -10,7 +10,12 @@ plugins {
 kotlin {
     android {
         namespace = "ru.realism.cmp.composeapp"
-        compileSdk = 37
+
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_21)

@@ -12,7 +12,12 @@ dependencies {
 
 android {
     namespace = "ru.realism.cmp.androidapp"
-    compileSdk = 37
+
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "ru.realism.cmp"

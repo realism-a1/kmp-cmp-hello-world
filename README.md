@@ -14,7 +14,8 @@ androidApp/    — Android application module
   src/main/     — AndroidManifest.xml, MainActivity.kt
 
 iosApp/        — Xcode project (SwiftUI wrapper for Compose)
-  iOSApp/       — ContentView.swift, iOSAppApp.swift, Info.plist
+  iosApp/       — ContentView.swift, iOSAppApp.swift, Info.plist
+  iosApp.xcodeproj/ — Xcode project file
 ```
 
 ## Tech Stack
