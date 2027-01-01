@@ -258,7 +258,7 @@
 				ENABLE_UNSAFE_BLOCK_DRIVER_EXCEPTION_HANDLING = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/composeApp/build/xcode-frameworks",
+					"$(PROJECT_DIR)/../composeApp/build/xcode-frameworks",
 				);
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -320,7 +320,7 @@
 				ENABLE_UNSAFE_BLOCK_DRIVER_EXCEPTION_HANDLING = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/composeApp/build/xcode-frameworks",
+					"$(PROJECT_DIR)/../composeApp/build/xcode-frameworks",
 				);
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
