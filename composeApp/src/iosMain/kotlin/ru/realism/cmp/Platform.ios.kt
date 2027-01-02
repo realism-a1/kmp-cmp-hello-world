@@ -1,8 +1,8 @@
 package ru.realism.cmp
 
-import platform.UIKit.UIScreen
+import platform.UIKit.UIDevice
 
 actual fun platformName(): String {
-    val version = UIScreen.mainScreen.currentDevice.systemVersion
+    val version = UIDevice.currentDevice().systemVersion
     return "iOS $version"
 }
