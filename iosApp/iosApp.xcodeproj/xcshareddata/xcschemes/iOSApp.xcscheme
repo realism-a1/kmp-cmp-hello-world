@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<scheme
-   lastEditedVersion="2"
+<Scheme
+   lastEdited="4"
+   lastUpgradeVersion="none"
    version="1.9">
    <BuildAction
-      buildArguments="."
       parallelizeBuildables="YES"
       buildImplicitDependencies="YES">
       <BuildActionEntries>
@@ -15,7 +15,8 @@
             buildForAnalyzing="YES">
             <BuildableReference
                BuildableIdentifier="primary"
-               BlueprintPath="iosApp/iosApp.xcodeproj/project.pbxproj"
+               BlueprintIdentifier="A1B2C3D4E5F60030"
+               BuildableName="iOSApp.app"
                BlueprintName="iOSApp"
                ReferencedContainer="container:iosApp.xcodeproj">
             </BuildableReference>
@@ -26,8 +27,11 @@
       buildConfiguration="Debug"
       selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB"
-      shouldUseLaunchSchemeArgsEnv="YES"
-      shouldAutocreateTestPlan="YES">
+      launchStyle="0"
+      useCustomWorkingDirectory="NO"
+      ignoresPersistentStateOnLaunch="NO"
+      debugDocumentVersion="YES"
+      debugExecutable="YES">
    </TestAction>
    <LaunchAction
       buildConfiguration="Debug"
@@ -51,4 +55,4 @@
       buildConfiguration="Release"
       revealArchiveInOrganizer="YES">
    </ArchiveAction>
-</scheme>
+</Scheme>
