@@ -13,10 +13,10 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A1B2C3D4E5F60004 /* iOSAppApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = iOSAppApp.swift; path = iOSApp/iOSAppApp.swift; sourceTree = "<group>"; };
-		A1B2C3D4E5F60006 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = ContentView.swift; path = iOSApp/ContentView.swift; sourceTree = "<group>"; };
-		A1B2C3D4E5F60008 /* Assets.xcassets */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = xcassets; name = Assets.xcassets; path = iOSApp/Assets.xcassets; sourceTree = "<group>"; };
-		A1B2C3D4E5F60009 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = plist; name = "Info.plist"; path = iOSApp/Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5F60004 /* iOSAppApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = iOSAppApp.swift; path = iOSAppApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60006 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = swift; name = ContentView.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60008 /* Assets.xcassets */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = xcassets; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F60009 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownExtension = plist; name = "Info.plist"; path = Info.plist; sourceTree = "<group>"; };
 		A1B2C3D4E5F6000A /* iOSApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -47,7 +47,7 @@
 				A1B2C3D4E5F60008 /* Assets.xcassets */,
 				A1B2C3D4E5F60009 /* Info.plist */,
 			);
-			path = iOSApp;
+			path = iosApp;
 			sourceTree = "<group>";
 		};
 		A1B2C3D4E5F60023 /* Products */ = {
