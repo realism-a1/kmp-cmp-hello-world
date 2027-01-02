@@ -47,10 +47,11 @@ APK location: `androidApp/build/outputs/apk/debug/androidApp-debug.apk`
 ### iOS Framework
 
 ```bash
-./gradlew :composeApp:assembleIOSDebug
+./gradlew :composeApp:embedAndSignAppleFrameworkForXcode
 ```
 
 > Note: iOS builds require macOS with Xcode installed.
+> This task is also invoked automatically from Xcode via the "Compile Kotlin Framework" build phase.
 
 ## Shared UI
 
